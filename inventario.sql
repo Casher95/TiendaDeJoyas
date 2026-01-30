@@ -1,0 +1,20 @@
+-- Estructura de la tabla requerida para el desafío
+CREATE TABLE inventario (
+    id SERIAL PRIMARY KEY, 
+    nombre VARCHAR(50), 
+    categoria VARCHAR(50), 
+    metal VARCHAR(50), 
+    precio INT, 
+    stock INT
+);
+
+-- Inserción de los datos iniciales (Material de apoyo)
+INSERT INTO inventario (nombre, categoria, metal, precio, stock) VALUES
+('Collar Heart', 'collar', 'oro', 20000, 2),
+('Collar History', 'collar', 'plata', 15000, 5),
+('Aros Berry', 'aros', 'oro', 12000, 10),
+('Aros Hook Blue', 'aros', 'oro', 25000, 4),
+('Anillo Wish', 'anillo', 'plata', 30000, 4);
+
+-- Consulta de verificación
+SELECT * FROM inventario;
